@@ -11,4 +11,8 @@ Each folder has its own `README.md` with detailed usage instructions.
 
 ## Dataset
 
-The smoke dataset used in the paper is available from [Google Drive](https://drive.google.com/drive/folders/1-6NR3M9qBi7FTpEt0rhRQeEWD_33mBGH?usp=sharing).
+The smoke dataset used in the paper is available on [Hugging Face](https://huggingface.co/datasets/pyronear/wildfires2025) under the Apache 2.0 license:
+
+```bash
+hf download pyronear/wildfires2025 --repo-type dataset --local-dir wildfires2025
+```
